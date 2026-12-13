@@ -1,6 +1,6 @@
 # 05｜关系形成与动力学
 
-[返回概述](overview.md) · [上一篇：04｜交换关系分析](exchange_analysis.md) · [下一篇：06｜关系识别与分析方法](relationship_identification.md)
+[返回目录](index.md) · [上一篇：04｜交换关系分析](exchange_analysis.md) · [下一篇：06｜关系识别与分析方法](relationship_identification.md)
 
 前面的文档从主体自身主观效用的形成结构出发，建立了交换关系与他利关系两大类、四种基础关系，并说明现实关系可以由不同基础关系共同构成。本篇进一步讨论这些结构怎样形成、增长、维持、缩小与重组，以及不同关系的变化怎样通过客观现实相互作用。
 
@@ -638,3 +638,5 @@ $$
 | [06｜关系识别与分析方法](relationship_identification.md) | 关系来源、认知错位、严格审查与一致性证据 |
 | [07｜解释能力](explanatory_power.md) | 对具体生活现象的关系结构及动力学解释 |
 | [08｜局限性与开放问题](limitations.md) | 理论边界、暂定经验判断及待研究问题 |
+
+[返回目录](index.md)
