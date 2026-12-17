@@ -1,6 +1,6 @@
 site_name: TDDM by NeverWitness
-site_url: https://neverwitness.github.io/three-desires-dynamics-model/
-site_description: Three Desires Dynamics Model
+site_url: https://neverwitness.github.io/love-and-exchange/
+site_description: Love and Exchange
 
 docs_dir: build_docs
 site_dir: site
@@ -36,14 +36,13 @@ plugins:
             概述: Overview
 
             核心概念: Core Concepts
-            基础模型与三欲: Base Model and Three Desires
-            动力学变化与分析: Dynamics and Analysis
+            基础关系与复合关系: Relationship Structures
+            交换关系分析: Exchange Analysis
+            关系形成与动力学: Dynamics Analysis
+            关系识别与分析方法: Relationship Identification
 
             解释能力: Explanatory Power
-            局限性: Limitations
-            相关理论: Related Theories
-
-            可能的检验和预测: Possible Experiments and Predictions
+            局限性与开放问题: Limitations
 
 markdown_extensions:
   - toc:
@@ -69,15 +68,15 @@ draft_docs: |
 nav:
   - 首页: index.md
 
+  - 概述：overview.md
+
   - 理论:
       - 核心概念: core_concepts.md
-      - 基础模型与三欲: base_model.md
-      - 动力学变化与分析: dynamics_analysis.md
+      - 基础关系与复合关系: relationship_structures
+      - 交换关系分析: exchange_analysis.md
+      - 关系形成与动力学: dynamics_analysis.md
+      - 关系识别与分析方法: relationship_identification.md
 
-  - 解释与科学背景:
+  - 边界:
       - 解释能力: explanatory_power.md
-      - 相关理论: related_theories.md
-
-  - 验证与边界:
       - 局限性: limitations.md
-      - 可检验预测: possible_verifications.md
