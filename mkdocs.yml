@@ -68,7 +68,7 @@ draft_docs: |
 nav:
   - 首页: index.md
 
-  - 概述：overview.md
+  - 概述:overview.md
 
   - 理论:
       - 核心概念: core_concepts.md
